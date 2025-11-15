@@ -6,7 +6,7 @@
 /*   By: apeuget <audrey.peuget@learner.42.tech>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/11 09:55:18 by apeuget           #+#    #+#             */
-/*   Updated: 2025/11/11 13:32:43 by apeuget          ###   ########.fr       */
+/*   Updated: 2025/11/15 13:40:50 by apeuget          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,6 +63,8 @@ char	*ft_strtrim(const char *s1, const char *set)
 {
 	char	*strtrimmed;
 
+	if (!s1 || !set)
+		return (NULL);
 	strtrimmed = ft_calloc(ft_strtrimmed_len(s1, set) + 1, sizeof(char));
 	if (!strtrimmed)
 		return (NULL);

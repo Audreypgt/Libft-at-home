@@ -6,7 +6,7 @@
 /*   By: apeuget <audrey.peuget@learner.42.tech>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/13 16:18:16 by apeuget           #+#    #+#             */
-/*   Updated: 2025/11/13 18:27:40 by apeuget          ###   ########.fr       */
+/*   Updated: 2025/11/15 17:38:47 by apeuget          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,7 @@ static char	**strarray_fill(const char *s, char c, char **str_array)
 		if (s[i] != c && (i == 0 || s[i - 1] == c))
 		{
 			len = 0;
-			while (s[i +len] != c && s[i + len] != '\0')
+			while (s[i + len] != c && s[i + len] != '\0')
 				len++;
 			str = malloc((len + 1) * sizeof(char));
 			if (!str)
@@ -75,6 +75,8 @@ char	**ft_split(char const *s, char c)
 	char	**str_array;
 	int		word_nb;
 
+	if (!s)
+		return (NULL);
 	word_nb = countword(s, c);
 	str_array = (char **)malloc((word_nb + 1) * sizeof(char *));
 	if (!str_array)

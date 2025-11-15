@@ -6,7 +6,7 @@
 #    By: apeuget <audrey.peuget@learner.42.tech>    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/11/03 12:15:09 by apeuget           #+#    #+#              #
-#    Updated: 2025/11/11 16:25:05 by apeuget          ###   ########.fr        #
+#    Updated: 2025/11/15 20:37:49 by apeuget          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -38,16 +38,24 @@ SRC = 	ft_isalpha.c\
 		ft_calloc.c\
 		ft_substr.c\
 		ft_strjoin.c\
-		ft_split.c\
-		ft_atoa.c\
 		ft_strtrim.c\
+		ft_split.c\
+		ft_itoa.c\
 		ft_strmapi.c\
 		ft_striteri.c\
 		ft_putchar_fd.c\
 		ft_putstr_fd.c\
 		ft_putendl_fd.c\
-		ft_putnbr_fd.c
-
+		ft_putnbr_fd.c\
+		ft_lstnew.c\
+		ft_lstadd_front.c\
+		ft_lstsize.c\
+		ft_lstlast.c\
+		ft_lstadd_back.c\
+		ft_lstdelone.c\
+		ft_lstclear.c\
+		ft_lstiter.c\
+		ft_lstmap.c
 #wildcard forbidden
 OBJ = $(SRC:.c=.o)
 HEADER = .

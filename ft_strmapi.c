@@ -6,7 +6,7 @@
 /*   By: apeuget <audrey.peuget@learner.42.tech>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/11 14:25:13 by apeuget           #+#    #+#             */
-/*   Updated: 2025/11/11 15:15:45 by apeuget          ###   ########.fr       */
+/*   Updated: 2025/11/15 13:38:24 by apeuget          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,8 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	unsigned int	i;
 
 	i = 0;
+	if (!s || !f)
+		return (NULL);
 	tab_res = calloc(ft_strlen(s) + 1, sizeof(char));
 	if (!tab_res)
 		return (NULL);

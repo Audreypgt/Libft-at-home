@@ -6,7 +6,7 @@
 /*   By: apeuget <audrey.peuget@learner.42.tech>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/07 17:41:29 by apeuget           #+#    #+#             */
-/*   Updated: 2025/11/10 13:32:49 by apeuget          ###   ########.fr       */
+/*   Updated: 2025/11/15 14:33:08 by apeuget          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,6 @@ int	ft_atoi(const char *str)
 		return (res * -1);
 	return (res);
 }
-
 // int	main(void)
 // {
 // 	char	str[] = "-12345fe9";

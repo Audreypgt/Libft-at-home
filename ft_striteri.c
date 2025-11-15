@@ -6,7 +6,7 @@
 /*   By: apeuget <audrey.peuget@learner.42.tech>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/11 15:19:14 by apeuget           #+#    #+#             */
-/*   Updated: 2025/11/11 16:23:10 by apeuget          ###   ########.fr       */
+/*   Updated: 2025/11/15 13:40:02 by apeuget          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 	size_t	i;
 
 	i = 0;
+	if (!s || !f)
+		return ;
 	while (i < ft_strlen(s))
 	{
 		f(i, &s[i]);
